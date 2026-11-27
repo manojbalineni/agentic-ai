@@ -1,7 +1,7 @@
 # 🤖 Agentic AI Learning Journey
 
 This repo tracks my path to learning **Agentic AI**, from Python basics to building autonomous AI agents.
-It holds my notes, code examples and practice exercises for each topic.
+It holds my notes, code examples and practice exercises, organized week by week.
 
 ---
 
@@ -14,11 +14,11 @@ I'm learning it step by step, one topic at a time.
 
 ## 🗺️ Learning Roadmap
 
-| #  | Topic             | Status         | Folder                                     |
-|----|-------------------|----------------|--------------------------------------------|
-| 1  | Python Refresher  | ✅ Completed   | [`01-python-refresher`](./01-python-refresher) |
-| 2  | Pydantic          | 🚧 In Progress | [`02-pydantic`](./02-pydantic)             |
-| 3  | _Coming soon..._  | ⏳ Planned     | —                                          |
+| Week | # | Topic            | Status         | Folder                                                   |
+|------|---|------------------|----------------|----------------------------------------------------------|
+| 1    | 1 | Python Refresher | ✅ Completed   | [`week-1/1_python-refresher`](./week-1/1_python-refresher) |
+| 1    | 2 | Pydantic         | 🚧 In Progress | [`week-1/2_pydantic`](./week-1/2_pydantic)               |
+| —    | 3 | _Coming soon..._ | ⏳ Planned     | —                                                        |
 
 **Legend:** ✅ Completed · 🚧 In Progress · ⏳ Planned
 
@@ -28,8 +28,9 @@ I'm learning it step by step, one topic at a time.
 
 ```
 agentic-ai/
-├── 01-python-refresher/
-├── 02-pydantic/
+├── week-1/
+│   ├── 1_python-refresher/
+│   └── 2_pydantic/
 └── README.md
 ```
 
@@ -37,14 +38,18 @@ agentic-ai/
 
 ## 📝 Topic Notes
 
-### 1. Python Refresher ✅
+### Week 1
+
+#### 1. Python Refresher ✅
 Core Python concepts needed for AI development: data types, functions, OOP, modules, error handling and more.
 
-### 2. Pydantic 🚧
+#### 2. Pydantic 🚧
 Data validation and settings management with Python type hints. Pydantic is widely used to define structured inputs and outputs for AI agents and LLM tools.
 
 <!--
-### 3. Topic Name ⏳
+### Week 2
+
+#### 3. Topic Name ⏳
 Short description of the topic.
 -->
 
@@ -61,31 +66,16 @@ Short description of the topic.
 
 ```bash
 # Clone the repo
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/manojbalineni/agentic-ai.git
+cd agentic-ai
 
 # Create a virtual environment
 python -m venv venv
 source venv/bin/activate      # On Windows: venv\Scripts\activate
 
-# Install dependencies
-pip install -r requirements.txt
+# Install Pydantic
+pip install pydantic
 ```
-
----
-
-## 📈 Progress Log
-
-| Date       | Update                         |
-|------------|--------------------------------|
-| YYYY-MM-DD | Completed Python Refresher     |
-| YYYY-MM-DD | Started Pydantic               |
-
----
-
-## 🤝 Connect
-
-If you're also learning Agentic AI, feel free to ⭐ the repo or open an issue to share ideas!
 
 ---
 
