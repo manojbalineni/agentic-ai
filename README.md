@@ -1,82 +1,117 @@
-# 🤖 Agentic AI Learning Journey
+# Agentic AI Learning Journey
 
-This repo tracks my path to learning **Agentic AI**, from Python basics to building autonomous AI agents.
-It holds my notes, code examples and practice exercises, organized week by week.
+This repository documents my learning journey through Agentic AI, covering Python fundamentals, data validation with Pydantic, and the progression from AI models to chatbots and agents.
 
----
+The topics are organized by week, with each topic kept as a separate Python project containing notebooks or source code.
 
-## 📌 About
+## Learning Roadmap
 
-Agentic AI means AI systems that can **reason, plan, use tools and take actions** on their own to reach a goal.
-I'm learning it step by step, one topic at a time.
+| Week | Topic | Status | Folder |
+| --- | --- | --- | --- |
+| 1 | Python Refresher | Completed | [`week-1/1_python-refresher`](./week-1/1_python-refresher) |
+| 1 | Pydantic | Completed | [`week-1/2_pydantic`](./week-1/2_pydantic) |
+| 2 | Python Agents | In Progress | [`week-2/1_python_agents`](./week-2/1_python_agents) |
+| 2 | Agent Project | Planned | [`week-2/project`](./week-2/project) |
 
----
+**Legend:** Completed | In Progress | Planned
 
-## 🗺️ Learning Roadmap
+## Repository Structure
 
-| Week | # | Topic            | Status         | Folder                                                   |
-|------|---|------------------|----------------|----------------------------------------------------------|
-| 1    | 1 | Python Refresher | ✅ Completed   | [`week-1/1_python-refresher`](./week-1/1_python-refresher) |
-| 1    | 2 | Pydantic         | 🚧 In Progress | [`week-1/2_pydantic`](./week-1/2_pydantic)               |
-| —    | 3 | _Coming soon..._ | ⏳ Planned     | —                                                        |
-
-**Legend:** ✅ Completed · 🚧 In Progress · ⏳ Planned
-
----
-
-## 📂 Repository Structure
-
-```
+```text
 agentic-ai/
 ├── week-1/
 │   ├── 1_python-refresher/
+│   │   ├── src/python_refresher/
+│   │   │   └── *.ipynb
+│   │   ├── pyproject.toml
+│   │   └── README.md
 │   └── 2_pydantic/
+│       ├── src/pydantic/
+│       │   ├── *.ipynb
+│       │   └── account.json
+│       ├── pyproject.toml
+│       └── README.md
+├── week-2/
+│   ├── 1_python_agents/
+│   │   ├── src/_1_python_agents/
+│   │   │   └── 1_ai_model_chatbot_agent.py
+│   │   ├── pyproject.toml
+│   │   └── README.md
+│   └── project/
+│       ├── src/project/
+│       ├── pyproject.toml
+│       └── README.md
 └── README.md
 ```
 
----
-
-## 📝 Topic Notes
+## Topics
 
 ### Week 1
 
-#### 1. Python Refresher ✅
-Core Python concepts needed for AI development: data types, functions, OOP, modules, error handling and more.
+#### Python Refresher
 
-#### 2. Pydantic 🚧
-Data validation and settings management with Python type hints. Pydantic is widely used to define structured inputs and outputs for AI agents and LLM tools.
+An introduction to the Python concepts used in AI development:
 
-<!--
+- Python basics
+- Data structures
+- Object-oriented programming
+- Error handling
+- Decorators
+
+Notebooks are available in [`week-1/1_python-refresher/src/python_refresher`](./week-1/1_python-refresher/src/python_refresher).
+
+#### Pydantic
+
+A practical introduction to data validation and settings management using Python type hints:
+
+- Pydantic basics
+- Structured data models
+- Validation and serialization
+
+Notebooks are available in [`week-1/2_pydantic/src/pydantic`](./week-1/2_pydantic/src/pydantic).
+
 ### Week 2
 
-#### 3. Topic Name ⏳
-Short description of the topic.
--->
+#### Python Agents
 
----
+A structural comparison of three AI patterns:
 
-## 🛠️ Tech Stack
+- **AI model:** performs a one-shot prediction without memory
+- **Chatbot:** adds conversational history
+- **Agent:** adds history and tool selection
 
-- **Language:** Python 3.x
-- **Libraries:** Pydantic _(more as I progress)_
+The example implementation is in [`1_ai_model_chatbot_agent.py`](./week-2/1_python_agents/src/_1_python_agents/1_ai_model_chatbot_agent.py).
 
----
+#### Agent Project
 
-## 🚀 Getting Started
+A starter project layout for upcoming hands-on Agentic AI implementations.
+
+## Technology
+
+- Python 3.12+
+- Pydantic
+- Jupyter notebooks
+- `uv` for project and environment management
+
+## Getting Started
+
+Clone the repository:
 
 ```bash
-# Clone the repo
 git clone https://github.com/manojbalineni/agentic-ai.git
 cd agentic-ai
-
-# Create a virtual environment
-python -m venv venv
-source venv/bin/activate      # On Windows: venv\Scripts\activate
-
-# Install Pydantic
-pip install pydantic
 ```
 
----
+Enter a topic project and use `uv` to run it. For example:
 
-> _"Learning one step at a time."_ 🌱
+```bash
+cd week-2/1_python_agents
+uv run python src/_1_python_agents/1_ai_model_chatbot_agent.py
+```
+
+You can also open the notebooks in VS Code or Jupyter:
+
+```bash
+code week-1/1_python-refresher
+code week-1/2_pydantic
+```
