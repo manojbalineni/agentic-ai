@@ -10,8 +10,9 @@ The lessons are organized by week, with each topic kept as a separate Python pro
 | --- | --- | --- | --- |
 | 1 | Python Refresher | ✅ Completed | [`week-1/1_python-refresher`](./week-1/1_python-refresher) |
 | 1 | Pydantic | ✅ Completed | [`week-1/2_pydantic`](./week-1/2_pydantic) |
-| 2 | Python Agents | 🚧 In Progress | [`week-2/1_python_agents`](./week-2/1_python_agents) |
-| 2 | Agent Project | ⏳ Planned | [`week-2/project`](./week-2/project) |
+| 2 | Python Agents | ✅ Completed | [`week-2/1_python_agents`](./week-2/1_python_agents) |
+| 2 | Agent Project | ✅ Completed | [`week-2/project`](./week-2/project) |
+| 3 | LangChain Basics | 🚧 In Progress | [`week-3/lang-chain-basics`](./week-3/lang-chain-basics) |
 
 **Legend:** ✅ Completed · 🚧 In Progress · ⏳ Planned
 
@@ -48,6 +49,13 @@ agentic-ai/
 │   │   └── README.md
 │   └── project/
 │       ├── src/project/
+│       │   └── streamlit_app.py
+│       ├── pyproject.toml
+│       ├── uv.lock
+│       └── README.md
+├── week-3/
+│   └── lang-chain-basics/
+│       ├── src/lang_chain_basics/
 │       ├── pyproject.toml
 │       └── README.md
 └── README.md
@@ -107,7 +115,29 @@ Key examples are in [`week-2/1_python_agents/src/_1_python_agents`](./week-2/1_p
 
 #### 🚀 Agent Project
 
-A starter project layout for upcoming hands-on Agentic AI implementations.
+**Project Zero Agent** — a Streamlit chat app that wraps a framework-free, tool-calling agent in a web UI.
+
+- **Agent loop:** choose → execute → observe → repeat, until the model gives a final answer or `max_turns` is reached
+- **Chat memory:** conversation history is kept in `st.session_state` so it survives Streamlit re-runs
+- **Model:** `gpt-4o-mini` via an OpenAI-compatible client (Groq and OpenRouter options are included but commented out)
+
+The agent can choose between three tools:
+
+| Tool | Purpose |
+| --- | --- |
+| `get_weather` | Returns sample weather data for Tokyo, Delhi, and London |
+| `calculator` | Safely evaluates arithmetic expressions (only digits, operators, and parentheses are allowed) |
+| `convert_currency` | Converts currencies using live rates from the free Frankfurter API |
+
+The app is in [`week-2/project/src/project/streamlit_app.py`](./week-2/project/src/project/streamlit_app.py).
+
+### 📙 Week 3
+
+#### 🔗 LangChain Basics
+
+A new project for learning how to build LLM applications and agents with the LangChain framework. The project scaffold is set up and lessons will be added as the week progresses.
+
+The project is in [`week-3/lang-chain-basics`](./week-3/lang-chain-basics).
 
 ## 🛠️ Technology
 
@@ -119,6 +149,8 @@ A starter project layout for upcoming hands-on Agentic AI implementations.
 - Anthropic API
 - Groq API
 - OpenRouter API
+- Streamlit
+- Frankfurter currency API
 - `uv` for project and environment management
 
 ## 🔑 Environment Setup
@@ -131,6 +163,8 @@ ANTHROPIC_API_KEY=your_anthropic_key
 GROQ_API_KEY=your_groq_key
 OPENROUTER_API_KEY=your_openrouter_key
 ```
+
+For the Agent Project, create a `.env` file inside `week-2/project` with `OPENAI_API_KEY` set.
 
 The provider demos select an available key at runtime. Groq and OpenRouter provide OpenAI-compatible integrations, while Anthropic uses the Anthropic SDK.
 
@@ -159,6 +193,14 @@ uv run python src/_1_python_agents/2_callling_open_ai.py
 uv run python src/_1_python_agents/3_calling_anthropic_api.py
 uv run python src/_1_python_agents/4_calling_groq_api.py
 uv run python src/_1_python_agents/5_calling_open_router.py
+```
+
+Run the Agent Project's Streamlit app:
+
+```bash
+cd week-2/project
+uv sync
+uv run streamlit run src/project/streamlit_app.py
 ```
 
 Open the notebooks in VS Code or Jupyter:
