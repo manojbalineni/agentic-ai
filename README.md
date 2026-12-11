@@ -12,7 +12,8 @@ The lessons are organized by week, with each topic kept as a separate Python pro
 | 1 | Pydantic | ✅ Completed | [`week-1/2_pydantic`](./week-1/2_pydantic) |
 | 2 | Python Agents | ✅ Completed | [`week-2/1_python_agents`](./week-2/1_python_agents) |
 | 2 | Agent Project | ✅ Completed | [`week-2/project`](./week-2/project) |
-| 3 | LangChain Basics | 🚧 In Progress | [`week-3/lang-chain-basics`](./week-3/lang-chain-basics) |
+| 3 | LangChain Basics | ✅ Completed | [`week-3/lang-chain-basics`](./week-3/lang-chain-basics) |
+| 4 | LangChain Course | 🚧 In Progress | [`week-4/langchain-course`](./week-4/langchain-course) |
 
 **Legend:** ✅ Completed · 🚧 In Progress · ⏳ Planned
 
@@ -59,6 +60,13 @@ agentic-ai/
 │       │   └── 1_lang_chain_basics.py
 │       ├── pyproject.toml
 │       ├── uv.lock
+│       └── README.md
+├── week-4/
+│   ├── Reference Materials/
+│   │   └── 1_Langchain_Introduction.ipynb
+│   └── langchain-course/
+│       ├── src/langchain_course/
+│       ├── pyproject.toml
 │       └── README.md
 └── README.md
 ```
@@ -145,6 +153,18 @@ Learning how to build LLM applications and agents with the LangChain framework, 
 
 The first lesson shows how LangChain replaces the hand-written agent loop from Week 2: the model is selected with a provider-prefixed string (`openai:...`), plain Python functions with docstrings become tools, and `agent.invoke(...)` returns the full message history, with the final answer in the last message.
 
+### 📕 Week 4
+
+#### 🦜 LangChain Course
+
+A deeper course on the LangChain ecosystem. The `langchain-course` project scaffold is set up, and lessons will be added as the week progresses.
+
+Reference notes are in [`week-4/Reference Materials`](./week-4/Reference%20Materials):
+
+| Notebook | Purpose |
+| --- | --- |
+| `1_Langchain_Introduction.ipynb` | Introduces the LangChain ecosystem: what LangGraph, LangChain, Deep Agents, and LangSmith each do, the three tiers they form, and a timeline of how the framework has changed |
+
 The project is in [`week-3/lang-chain-basics`](./week-3/lang-chain-basics).
 
 ## 🛠️ Technology
@@ -227,4 +247,5 @@ Open the notebooks in VS Code or Jupyter:
 ```bash
 code week-1/1_python-refresher
 code week-1/2_pydantic
+code "week-4/Reference Materials"
 ```
