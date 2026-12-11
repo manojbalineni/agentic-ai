@@ -56,7 +56,9 @@ agentic-ai/
 ├── week-3/
 │   └── lang-chain-basics/
 │       ├── src/lang_chain_basics/
+│       │   └── 1_lang_chain_basics.py
 │       ├── pyproject.toml
+│       ├── uv.lock
 │       └── README.md
 └── README.md
 ```
@@ -135,7 +137,13 @@ The app is in [`week-2/project/src/project/streamlit_app.py`](./week-2/project/s
 
 #### 🔗 LangChain Basics
 
-A new project for learning how to build LLM applications and agents with the LangChain framework. The project scaffold is set up and lessons will be added as the week progresses.
+Learning how to build LLM applications and agents with the LangChain framework, using `langchain`, `langchain-openai`, and `langchain-anthropic`.
+
+| File | Purpose |
+| --- | --- |
+| `1_lang_chain_basics.py` | Builds a first agent with `create_agent`, gives it a `get_weather` tool, and invokes it with a user message |
+
+The first lesson shows how LangChain replaces the hand-written agent loop from Week 2: the model is selected with a provider-prefixed string (`openai:...`), plain Python functions with docstrings become tools, and `agent.invoke(...)` returns the full message history, with the final answer in the last message.
 
 The project is in [`week-3/lang-chain-basics`](./week-3/lang-chain-basics).
 
@@ -150,6 +158,7 @@ The project is in [`week-3/lang-chain-basics`](./week-3/lang-chain-basics).
 - Groq API
 - OpenRouter API
 - Streamlit
+- LangChain (`langchain`, `langchain-openai`, `langchain-anthropic`)
 - Frankfurter currency API
 - `uv` for project and environment management
 
@@ -165,6 +174,8 @@ OPENROUTER_API_KEY=your_openrouter_key
 ```
 
 For the Agent Project, create a `.env` file inside `week-2/project` with `OPENAI_API_KEY` set.
+
+For LangChain Basics, create a `.env` file inside `week-3/lang-chain-basics` with `OPENAI_API_KEY` set (add `ANTHROPIC_API_KEY` to try Anthropic models).
 
 The provider demos select an available key at runtime. Groq and OpenRouter provide OpenAI-compatible integrations, while Anthropic uses the Anthropic SDK.
 
@@ -201,6 +212,14 @@ Run the Agent Project's Streamlit app:
 cd week-2/project
 uv sync
 uv run streamlit run src/project/streamlit_app.py
+```
+
+Run the LangChain Basics agent:
+
+```bash
+cd week-3/lang-chain-basics
+uv sync
+uv run python src/lang_chain_basics/1_lang_chain_basics.py
 ```
 
 Open the notebooks in VS Code or Jupyter:
