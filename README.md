@@ -66,6 +66,11 @@ agentic-ai/
 │   │   └── 1_Langchain_Introduction.ipynb
 │   └── langchain-course/
 │       ├── src/langchain_course/
+│       │   ├── Commands/
+│       │   │   └── commands.txt
+│       │   └── Jupyter Notebooks/
+│       │       ├── 1_set_up.ipynb
+│       │       └── 2_models_in_langchain.ipynb
 │       ├── pyproject.toml
 │       └── README.md
 └── README.md
@@ -157,7 +162,16 @@ The first lesson shows how LangChain replaces the hand-written agent loop from W
 
 #### 🦜 LangChain Course
 
-A deeper course on the LangChain ecosystem. The `langchain-course` project scaffold is set up, and lessons will be added as the week progresses.
+A deeper course on the LangChain ecosystem. The project uses `langchain`, `langchain-openai`, `langchain-openrouter`, `langchain-community`, and `langgraph`. It also installs `langchain-mcp-adapters`, `langchain-chroma`, `chromadb`, and `pypdf` for the MCP and retrieval (RAG) lessons ahead.
+
+Lesson notebooks are in [`week-4/langchain-course/src/langchain_course/Jupyter Notebooks`](./week-4/langchain-course/src/langchain_course/Jupyter%20Notebooks):
+
+| Notebook | Purpose |
+| --- | --- |
+| `1_set_up.ipynb` | Loads API keys from `.env` and checks the setup by building and invoking a first agent with `create_agent` |
+| `2_models_in_langchain.ipynb` | Uses `init_chat_model` to create chat models from a model name or a provider-prefixed string (`openai:...`), sends `SystemMessage`/`HumanMessage` lists, inspects the `AIMessage` response, and calls models through OpenRouter (`auto`, a specific model, and the free `openrouter/free` router) |
+
+The `uv` commands used to create the project and add its dependencies are listed in [`Commands/commands.txt`](./week-4/langchain-course/src/langchain_course/Commands/commands.txt).
 
 Reference notes are in [`week-4/Reference Materials`](./week-4/Reference%20Materials):
 
@@ -178,7 +192,10 @@ The project is in [`week-3/lang-chain-basics`](./week-3/lang-chain-basics).
 - Groq API
 - OpenRouter API
 - Streamlit
-- LangChain (`langchain`, `langchain-openai`, `langchain-anthropic`)
+- LangChain (`langchain`, `langchain-openai`, `langchain-anthropic`, `langchain-openrouter`, `langchain-community`)
+- LangGraph
+- Chroma (`chromadb`, `langchain-chroma`) and `pypdf`
+- MCP adapters (`langchain-mcp-adapters`)
 - Frankfurter currency API
 - `uv` for project and environment management
 
@@ -196,6 +213,8 @@ OPENROUTER_API_KEY=your_openrouter_key
 For the Agent Project, create a `.env` file inside `week-2/project` with `OPENAI_API_KEY` set.
 
 For LangChain Basics, create a `.env` file inside `week-3/lang-chain-basics` with `OPENAI_API_KEY` set (add `ANTHROPIC_API_KEY` to try Anthropic models).
+
+For the LangChain Course, create a `.env` file inside `week-4/langchain-course` with `OPENAI_API_KEY` and `OPENROUTER_API_KEY` set.
 
 The provider demos select an available key at runtime. Groq and OpenRouter provide OpenAI-compatible integrations, while Anthropic uses the Anthropic SDK.
 
@@ -248,4 +267,5 @@ Open the notebooks in VS Code or Jupyter:
 code week-1/1_python-refresher
 code week-1/2_pydantic
 code "week-4/Reference Materials"
+code week-4/langchain-course
 ```
