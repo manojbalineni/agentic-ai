@@ -63,7 +63,9 @@ agentic-ai/
 │       └── README.md
 ├── week-4/
 │   ├── Reference Materials/
-│   │   └── 1_Langchain_Introduction.ipynb
+│   │   ├── 1_Langchain_Introduction.ipynb
+│   │   ├── 2_environment_models_messages.ipynb
+│   │   └── 3_prompt_templates_structured_output.ipynb
 │   └── langchain-course/
 │       ├── src/langchain_course/
 │       │   ├── Commands/
@@ -169,7 +171,7 @@ Lesson notebooks are in [`week-4/langchain-course/src/langchain_course/Jupyter N
 | Notebook | Purpose |
 | --- | --- |
 | `1_set_up.ipynb` | Loads API keys from `.env` and checks the setup by building and invoking a first agent with `create_agent` |
-| `2_models_in_langchain.ipynb` | Uses `init_chat_model` to create chat models from a model name or a provider-prefixed string (`openai:...`), sends `SystemMessage`/`HumanMessage` lists, inspects the `AIMessage` response, and calls models through OpenRouter (`auto`, a specific model, and the free `openrouter/free` router) |
+| `2_models_in_langchain.ipynb` | Uses `init_chat_model` to create chat models from a model name or a provider-prefixed string (`openai:...`), sends `SystemMessage`/`HumanMessage` lists, inspects the `AIMessage` response, and calls models through OpenRouter (`auto`, a specific model, and the free `openrouter/free` router). It then covers model parameters (`temperature`, `timeout`, `max_tokens`, `max_retries`), invocation with role dicts or message objects, streaming with `stream()` and combining `AIMessageChunk`s, `batch()` and `batch_as_completed()`, binding tools with `bind_tools()` and reading `tool_calls`, and structured output with `with_structured_output()` and a Pydantic model |
 
 The `uv` commands used to create the project and add its dependencies are listed in [`Commands/commands.txt`](./week-4/langchain-course/src/langchain_course/Commands/commands.txt).
 
@@ -178,8 +180,10 @@ Reference notes are in [`week-4/Reference Materials`](./week-4/Reference%20Mater
 | Notebook | Purpose |
 | --- | --- |
 | `1_Langchain_Introduction.ipynb` | Introduces the LangChain ecosystem: what LangGraph, LangChain, Deep Agents, and LangSmith each do, the three tiers they form, and a timeline of how the framework has changed |
+| `2_environment_models_messages.ipynb` | Covers environment setup (packages, `.env` API keys, a quickstart check) and the standard model interface: System/Human/AI/Tool messages, the full `AIMessage` object, token usage metadata, streaming `AIMessageChunk`s, and tool call requests |
+| `3_prompt_templates_structured_output.ipynb` | Builds reusable `ChatPromptTemplate`s piped into models with `\|`, then forces structured output with `with_structured_output()`, comparing Pydantic `BaseModel` vs. `TypedDict` and `ToolStrategy` vs. `ProviderStrategy`, ending with a template-to-structured-output pipeline |
 
-The project is in [`week-3/lang-chain-basics`](./week-3/lang-chain-basics).
+The project is in [`week-4/langchain-course`](./week-4/langchain-course).
 
 ## 🛠️ Technology
 
