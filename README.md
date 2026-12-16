@@ -72,7 +72,8 @@ agentic-ai/
 │       │   │   └── commands.txt
 │       │   └── Jupyter Notebooks/
 │       │       ├── 1_set_up.ipynb
-│       │       └── 2_models_in_langchain.ipynb
+│       │       ├── 2_models_in_langchain.ipynb
+│       │       └── 3_messages_langchain.ipynb
 │       ├── pyproject.toml
 │       └── README.md
 └── README.md
@@ -172,6 +173,7 @@ Lesson notebooks are in [`week-4/langchain-course/src/langchain_course/Jupyter N
 | --- | --- |
 | `1_set_up.ipynb` | Loads API keys from `.env` and checks the setup by building and invoking a first agent with `create_agent` |
 | `2_models_in_langchain.ipynb` | Uses `init_chat_model` to create chat models from a model name or a provider-prefixed string (`openai:...`), sends `SystemMessage`/`HumanMessage` lists, inspects the `AIMessage` response, and calls models through OpenRouter (`auto`, a specific model, and the free `openrouter/free` router). It then covers model parameters (`temperature`, `timeout`, `max_tokens`, `max_retries`), invocation with role dicts or message objects, streaming with `stream()` and combining `AIMessageChunk`s, `batch()` and `batch_as_completed()`, binding tools with `bind_tools()` and reading `tool_calls`, and structured output with `with_structured_output()` and a Pydantic model |
+| `3_messages_langchain.ipynb` | Works with LangChain message types: a single string vs. a message list vs. role dicts, `SystemMessage` to set behaviour, `HumanMessage` (text and multimodal content), `AIMessage` with `usage_metadata` and `tool_calls`, and `ToolMessage`. It runs a manual tool loop: the model requests `get_weather`, the notebook calls it, then sends the result back as a `ToolMessage` to get the final answer |
 
 The `uv` commands used to create the project and add its dependencies are listed in [`Commands/commands.txt`](./week-4/langchain-course/src/langchain_course/Commands/commands.txt).
 
