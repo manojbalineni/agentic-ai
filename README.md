@@ -2,18 +2,19 @@
 
 This repository documents a hands-on learning journey through Agentic AI, from Python fundamentals and Pydantic validation to model calls, structured responses, and tool-using agents.
 
-The lessons are organized by week, with each topic kept as a separate Python project containing notebooks or source code.
+The lessons are organized by module, with each topic kept as a separate Python project containing notebooks or source code.
 
 ## 🗺️ Learning Roadmap
 
-| Week | Topic | Status | Folder |
+| Module | Topic | Status | Folder |
 | --- | --- | --- | --- |
-| 1 | Python Refresher | ✅ Completed | [`week-1/1_python-refresher`](./week-1/1_python-refresher) |
-| 1 | Pydantic | ✅ Completed | [`week-1/2_pydantic`](./week-1/2_pydantic) |
-| 2 | Python Agents | ✅ Completed | [`week-2/1_python_agents`](./week-2/1_python_agents) |
-| 2 | Agent Project | ✅ Completed | [`week-2/project`](./week-2/project) |
-| 3 | LangChain Basics | ✅ Completed | [`week-3/lang-chain-basics`](./week-3/lang-chain-basics) |
-| 4 | LangChain Course | 🚧 In Progress | [`week-4/langchain-course`](./week-4/langchain-course) |
+| 1 | Python Refresher | ✅ Completed | [`1_python_basics_and_pydantic/1_python-refresher`](./1_python_basics_and_pydantic/1_python-refresher) |
+| 1 | Pydantic | ✅ Completed | [`1_python_basics_and_pydantic/2_pydantic`](./1_python_basics_and_pydantic/2_pydantic) |
+| 2 | Python Agents | ✅ Completed | [`2_agents_with_python_and_project/1_python_agents`](./2_agents_with_python_and_project/1_python_agents) |
+| 2 | Agent Project | ✅ Completed | [`2_agents_with_python_and_project/project`](./2_agents_with_python_and_project/project) |
+| 3 | LangChain Basics | ✅ Completed | [`3_langchain_introduction/lang-chain-basics`](./3_langchain_introduction/lang-chain-basics) |
+| 4 | LangChain Models & Messages | ✅ Completed | [`4_langchain_models_messages/langchain-course`](./4_langchain_models_messages/langchain-course) |
+| 5 | LangChain Structured Output & Tools | 🚧 In Progress | [`5_langchain_structured_output_tools/langchain_structured_output_tools`](./5_langchain_structured_output_tools/langchain_structured_output_tools) |
 
 **Legend:** ✅ Completed · 🚧 In Progress · ⏳ Planned
 
@@ -21,7 +22,7 @@ The lessons are organized by week, with each topic kept as a separate Python pro
 
 ```text
 agentic-ai/
-├── week-1/
+├── 1_python_basics_and_pydantic/
 │   ├── 1_python-refresher/
 │   │   ├── src/python_refresher/
 │   │   │   └── *.ipynb
@@ -33,7 +34,7 @@ agentic-ai/
 │       │   └── account.json
 │       ├── pyproject.toml
 │       └── README.md
-├── week-2/
+├── 2_agents_with_python_and_project/
 │   ├── 1_python_agents/
 │   │   ├── src/_1_python_agents/
 │   │   │   ├── 1_ai_model_chatbot_agent.py
@@ -54,18 +55,20 @@ agentic-ai/
 │       ├── pyproject.toml
 │       ├── uv.lock
 │       └── README.md
-├── week-3/
+├── 3_langchain_introduction/
 │   └── lang-chain-basics/
 │       ├── src/lang_chain_basics/
 │       │   └── 1_lang_chain_basics.py
 │       ├── pyproject.toml
 │       ├── uv.lock
 │       └── README.md
-├── week-4/
+├── 4_langchain_models_messages/
 │   ├── Reference Materials/
 │   │   ├── 1_Langchain_Introduction.ipynb
 │   │   ├── 2_environment_models_messages.ipynb
-│   │   └── 3_prompt_templates_structured_output.ipynb
+│   │   ├── 3_prompt_templates_structured_output.ipynb
+│   │   ├── 4_Langchain_structured_output_tools_agents.ipynb
+│   │   └── 5_Revision_Parts_1-4.ipynb
 │   └── langchain-course/
 │       ├── src/langchain_course/
 │       │   ├── Commands/
@@ -75,13 +78,21 @@ agentic-ai/
 │       │       ├── 2_models_in_langchain.ipynb
 │       │       └── 3_messages_langchain.ipynb
 │       ├── pyproject.toml
+│       ├── uv.lock
+│       └── README.md
+├── 5_langchain_structured_output_tools/
+│   ├── reference materials/
+│   └── langchain_structured_output_tools/
+│       ├── src/langchain_structured_output_tools/
+│       │   └── __init__.py
+│       ├── pyproject.toml
 │       └── README.md
 └── README.md
 ```
 
 ## 📝 Topics
 
-### 📘 Week 1
+### 📘 Module 1 — Python Basics and Pydantic
 
 #### 🐍 Python Refresher
 
@@ -92,7 +103,7 @@ An introduction to Python concepts used in AI development:
 - Error handling
 - Decorators
 
-Notebooks are available in [`week-1/1_python-refresher/src/python_refresher`](./week-1/1_python-refresher/src/python_refresher).
+Notebooks are available in [`1_python_basics_and_pydantic/1_python-refresher/src/python_refresher`](./1_python_basics_and_pydantic/1_python-refresher/src/python_refresher).
 
 #### 🧩 Pydantic
 
@@ -102,9 +113,9 @@ A practical introduction to data validation and settings management using Python
 - Structured data models
 - Validation and serialization
 
-Notebooks are available in [`week-1/2_pydantic/src/pydantic`](./week-1/2_pydantic/src/pydantic).
+Notebooks are available in [`1_python_basics_and_pydantic/2_pydantic/src/pydantic`](./1_python_basics_and_pydantic/2_pydantic/src/pydantic).
 
-### 📗 Week 2
+### 📗 Module 2 — Agents with Python and Project
 
 #### 🧠 Python Agents
 
@@ -117,7 +128,7 @@ The Python Agents project progresses through increasingly capable AI patterns:
 - **Structured output:** validates model replies with Pydantic
 - **Tool calling:** lets the model choose and invoke Python functions
 
-Key examples are in [`week-2/1_python_agents/src/_1_python_agents`](./week-2/1_python_agents/src/_1_python_agents):
+Key examples are in [`2_agents_with_python_and_project/1_python_agents/src/_1_python_agents`](./2_agents_with_python_and_project/1_python_agents/src/_1_python_agents):
 
 | File | Purpose |
 | --- | --- |
@@ -147,9 +158,9 @@ The agent can choose between three tools:
 | `calculator` | Safely evaluates arithmetic expressions (only digits, operators, and parentheses are allowed) |
 | `convert_currency` | Converts currencies using live rates from the free Frankfurter API |
 
-The app is in [`week-2/project/src/project/streamlit_app.py`](./week-2/project/src/project/streamlit_app.py).
+The app is in [`2_agents_with_python_and_project/project/src/project/streamlit_app.py`](./2_agents_with_python_and_project/project/src/project/streamlit_app.py).
 
-### 📙 Week 3
+### 📙 Module 3 — LangChain Introduction
 
 #### 🔗 LangChain Basics
 
@@ -159,15 +170,15 @@ Learning how to build LLM applications and agents with the LangChain framework, 
 | --- | --- |
 | `1_lang_chain_basics.py` | Builds a first agent with `create_agent`, gives it a `get_weather` tool, and invokes it with a user message |
 
-The first lesson shows how LangChain replaces the hand-written agent loop from Week 2: the model is selected with a provider-prefixed string (`openai:...`), plain Python functions with docstrings become tools, and `agent.invoke(...)` returns the full message history, with the final answer in the last message.
+The first lesson shows how LangChain replaces the hand-written agent loop from Module 2: the model is selected with a provider-prefixed string (`openai:...`), plain Python functions with docstrings become tools, and `agent.invoke(...)` returns the full message history, with the final answer in the last message.
 
-### 📕 Week 4
+### 📕 Module 4 — LangChain Models and Messages
 
 #### 🦜 LangChain Course
 
 A deeper course on the LangChain ecosystem. The project uses `langchain`, `langchain-openai`, `langchain-openrouter`, `langchain-community`, and `langgraph`. It also installs `langchain-mcp-adapters`, `langchain-chroma`, `chromadb`, and `pypdf` for the MCP and retrieval (RAG) lessons ahead.
 
-Lesson notebooks are in [`week-4/langchain-course/src/langchain_course/Jupyter Notebooks`](./week-4/langchain-course/src/langchain_course/Jupyter%20Notebooks):
+Lesson notebooks are in [`4_langchain_models_messages/langchain-course/src/langchain_course/Jupyter Notebooks`](./4_langchain_models_messages/langchain-course/src/langchain_course/Jupyter%20Notebooks):
 
 | Notebook | Purpose |
 | --- | --- |
@@ -175,17 +186,27 @@ Lesson notebooks are in [`week-4/langchain-course/src/langchain_course/Jupyter N
 | `2_models_in_langchain.ipynb` | Uses `init_chat_model` to create chat models from a model name or a provider-prefixed string (`openai:...`), sends `SystemMessage`/`HumanMessage` lists, inspects the `AIMessage` response, and calls models through OpenRouter (`auto`, a specific model, and the free `openrouter/free` router). It then covers model parameters (`temperature`, `timeout`, `max_tokens`, `max_retries`), invocation with role dicts or message objects, streaming with `stream()` and combining `AIMessageChunk`s, `batch()` and `batch_as_completed()`, binding tools with `bind_tools()` and reading `tool_calls`, and structured output with `with_structured_output()` and a Pydantic model |
 | `3_messages_langchain.ipynb` | Works with LangChain message types: a single string vs. a message list vs. role dicts, `SystemMessage` to set behaviour, `HumanMessage` (text and multimodal content), `AIMessage` with `usage_metadata` and `tool_calls`, and `ToolMessage`. It runs a manual tool loop: the model requests `get_weather`, the notebook calls it, then sends the result back as a `ToolMessage` to get the final answer |
 
-The `uv` commands used to create the project and add its dependencies are listed in [`Commands/commands.txt`](./week-4/langchain-course/src/langchain_course/Commands/commands.txt).
+The `uv` commands used to create the project and add its dependencies are listed in [`Commands/commands.txt`](./4_langchain_models_messages/langchain-course/src/langchain_course/Commands/commands.txt).
 
-Reference notes are in [`week-4/Reference Materials`](./week-4/Reference%20Materials):
+Reference notes are in [`4_langchain_models_messages/Reference Materials`](./4_langchain_models_messages/Reference%20Materials):
 
 | Notebook | Purpose |
 | --- | --- |
 | `1_Langchain_Introduction.ipynb` | Introduces the LangChain ecosystem: what LangGraph, LangChain, Deep Agents, and LangSmith each do, the three tiers they form, and a timeline of how the framework has changed |
 | `2_environment_models_messages.ipynb` | Covers environment setup (packages, `.env` API keys, a quickstart check) and the standard model interface: System/Human/AI/Tool messages, the full `AIMessage` object, token usage metadata, streaming `AIMessageChunk`s, and tool call requests |
 | `3_prompt_templates_structured_output.ipynb` | Builds reusable `ChatPromptTemplate`s piped into models with `\|`, then forces structured output with `with_structured_output()`, comparing Pydantic `BaseModel` vs. `TypedDict` and `ToolStrategy` vs. `ProviderStrategy`, ending with a template-to-structured-output pipeline |
+| `4_Langchain_structured_output_tools_agents.ipynb` | Outlines the next three parts (Structured Output → Tools → Agents) around one running example, CineBot, and diagrams how `with_structured_output()` picks `ProviderStrategy` or `ToolStrategy` |
+| `5_Revision_Parts_1-4.ipynb` | Revises Parts 1–4 in one place: the LangChain family and agent model, environment setup, models and messages (parameters, streaming, batching, tool calls, `ToolMessage` and its `artifact`), and prompt templates (`ChatPromptTemplate`, escaping curly braces, `MessagesPlaceholder`, message coercion rules) |
 
-The project is in [`week-4/langchain-course`](./week-4/langchain-course).
+The project is in [`4_langchain_models_messages/langchain-course`](./4_langchain_models_messages/langchain-course).
+
+### 📓 Module 5 — LangChain Structured Output and Tools
+
+#### 🧰 LangChain Structured Output & Tools
+
+A new project for the next part of the course: structured output, tools, and agents in LangChain. It has been created with `uv` and currently contains only the starter package in [`5_langchain_structured_output_tools/langchain_structured_output_tools/src/langchain_structured_output_tools`](./5_langchain_structured_output_tools/langchain_structured_output_tools/src/langchain_structured_output_tools). Lessons and reference notes will be added as the module progresses.
+
+The project is in [`5_langchain_structured_output_tools/langchain_structured_output_tools`](./5_langchain_structured_output_tools/langchain_structured_output_tools).
 
 ## 🛠️ Technology
 
@@ -207,7 +228,7 @@ The project is in [`week-4/langchain-course`](./week-4/langchain-course).
 
 ## 🔑 Environment Setup
 
-Create a `.env` file inside `week-2/1_python_agents` and add one or more provider keys:
+Create a `.env` file inside `2_agents_with_python_and_project/1_python_agents` and add one or more provider keys:
 
 ```env
 OPENAI_API_KEY=your_openai_key
@@ -216,11 +237,11 @@ GROQ_API_KEY=your_groq_key
 OPENROUTER_API_KEY=your_openrouter_key
 ```
 
-For the Agent Project, create a `.env` file inside `week-2/project` with `OPENAI_API_KEY` set.
+For the Agent Project, create a `.env` file inside `2_agents_with_python_and_project/project` with `OPENAI_API_KEY` set.
 
-For LangChain Basics, create a `.env` file inside `week-3/lang-chain-basics` with `OPENAI_API_KEY` set (add `ANTHROPIC_API_KEY` to try Anthropic models).
+For LangChain Basics, create a `.env` file inside `3_langchain_introduction/lang-chain-basics` with `OPENAI_API_KEY` set (add `ANTHROPIC_API_KEY` to try Anthropic models).
 
-For the LangChain Course, create a `.env` file inside `week-4/langchain-course` with `OPENAI_API_KEY` and `OPENROUTER_API_KEY` set.
+For the LangChain Course, create a `.env` file inside `4_langchain_models_messages/langchain-course` with `OPENAI_API_KEY` and `OPENROUTER_API_KEY` set.
 
 The provider demos select an available key at runtime. Groq and OpenRouter provide OpenAI-compatible integrations, while Anthropic uses the Anthropic SDK.
 
@@ -236,7 +257,7 @@ cd agentic-ai
 Enter a topic project and use `uv` to run it. For example:
 
 ```bash
-cd week-2/1_python_agents
+cd 2_agents_with_python_and_project/1_python_agents
 uv sync
 uv run python src/_1_python_agents/1_ai_model_chatbot_agent.py
 uv run python src/_1_python_agents/9_ai_to_choose_tool.py
@@ -254,7 +275,7 @@ uv run python src/_1_python_agents/5_calling_open_router.py
 Run the Agent Project's Streamlit app:
 
 ```bash
-cd week-2/project
+cd 2_agents_with_python_and_project/project
 uv sync
 uv run streamlit run src/project/streamlit_app.py
 ```
@@ -262,7 +283,7 @@ uv run streamlit run src/project/streamlit_app.py
 Run the LangChain Basics agent:
 
 ```bash
-cd week-3/lang-chain-basics
+cd 3_langchain_introduction/lang-chain-basics
 uv sync
 uv run python src/lang_chain_basics/1_lang_chain_basics.py
 ```
@@ -270,8 +291,8 @@ uv run python src/lang_chain_basics/1_lang_chain_basics.py
 Open the notebooks in VS Code or Jupyter:
 
 ```bash
-code week-1/1_python-refresher
-code week-1/2_pydantic
-code "week-4/Reference Materials"
-code week-4/langchain-course
+code 1_python_basics_and_pydantic/1_python-refresher
+code 1_python_basics_and_pydantic/2_pydantic
+code "4_langchain_models_messages/Reference Materials"
+code 4_langchain_models_messages/langchain-course
 ```
