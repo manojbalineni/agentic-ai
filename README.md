@@ -67,8 +67,7 @@ agentic-ai/
 │   │   ├── 1_Langchain_Introduction.ipynb
 │   │   ├── 2_environment_models_messages.ipynb
 │   │   ├── 3_prompt_templates_structured_output.ipynb
-│   │   ├── 4_Langchain_structured_output_tools_agents.ipynb
-│   │   └── 5_Revision_Parts_1-4.ipynb
+│   │   └── 4_Revision_Parts_1-4.ipynb
 │   └── langchain-course/
 │       ├── src/langchain_course/
 │       │   ├── Commands/
@@ -82,6 +81,7 @@ agentic-ai/
 │       └── README.md
 ├── 5_langchain_structured_output_tools/
 │   ├── reference materials/
+│   │   └── 1_Langchain_structured_output_tools_agents.ipynb
 │   └── langchain_structured_output_tools/
 │       ├── src/langchain_structured_output_tools/
 │       │   └── __init__.py
@@ -195,8 +195,7 @@ Reference notes are in [`4_langchain_models_messages/Reference Materials`](./4_l
 | `1_Langchain_Introduction.ipynb` | Introduces the LangChain ecosystem: what LangGraph, LangChain, Deep Agents, and LangSmith each do, the three tiers they form, and a timeline of how the framework has changed |
 | `2_environment_models_messages.ipynb` | Covers environment setup (packages, `.env` API keys, a quickstart check) and the standard model interface: System/Human/AI/Tool messages, the full `AIMessage` object, token usage metadata, streaming `AIMessageChunk`s, and tool call requests |
 | `3_prompt_templates_structured_output.ipynb` | Builds reusable `ChatPromptTemplate`s piped into models with `\|`, then forces structured output with `with_structured_output()`, comparing Pydantic `BaseModel` vs. `TypedDict` and `ToolStrategy` vs. `ProviderStrategy`, ending with a template-to-structured-output pipeline |
-| `4_Langchain_structured_output_tools_agents.ipynb` | Outlines the next three parts (Structured Output → Tools → Agents) around one running example, CineBot, and diagrams how `with_structured_output()` picks `ProviderStrategy` or `ToolStrategy` |
-| `5_Revision_Parts_1-4.ipynb` | Revises Parts 1–4 in one place: the LangChain family and agent model, environment setup, models and messages (parameters, streaming, batching, tool calls, `ToolMessage` and its `artifact`), and prompt templates (`ChatPromptTemplate`, escaping curly braces, `MessagesPlaceholder`, message coercion rules) |
+| `4_Revision_Parts_1-4.ipynb` | Revises Parts 1–4 in one place: the LangChain family and agent model, environment setup, models and messages (parameters, streaming, batching, tool calls, `ToolMessage` and its `artifact`), and prompt templates (`ChatPromptTemplate`, escaping curly braces, `MessagesPlaceholder`, message coercion rules) |
 
 The project is in [`4_langchain_models_messages/langchain-course`](./4_langchain_models_messages/langchain-course).
 
@@ -204,7 +203,13 @@ The project is in [`4_langchain_models_messages/langchain-course`](./4_langchain
 
 #### 🧰 LangChain Structured Output & Tools
 
-A new project for the next part of the course: structured output, tools, and agents in LangChain. It has been created with `uv` and currently contains only the starter package in [`5_langchain_structured_output_tools/langchain_structured_output_tools/src/langchain_structured_output_tools`](./5_langchain_structured_output_tools/langchain_structured_output_tools/src/langchain_structured_output_tools). Lessons and reference notes will be added as the module progresses.
+A new project for the next part of the course: structured output, tools, and agents in LangChain. It has been created with `uv` and currently contains only the starter package in [`5_langchain_structured_output_tools/langchain_structured_output_tools/src/langchain_structured_output_tools`](./5_langchain_structured_output_tools/langchain_structured_output_tools/src/langchain_structured_output_tools). Lessons will be added as the module progresses.
+
+Reference notes are in [`5_langchain_structured_output_tools/reference materials`](./5_langchain_structured_output_tools/reference%20materials):
+
+| Notebook | Purpose |
+| --- | --- |
+| `1_Langchain_structured_output_tools_agents.ipynb` | Outlines the next three parts (Structured Output → Tools → Agents) around one running example, CineBot, and diagrams how `with_structured_output()` picks `ProviderStrategy` or `ToolStrategy` |
 
 The project is in [`5_langchain_structured_output_tools/langchain_structured_output_tools`](./5_langchain_structured_output_tools/langchain_structured_output_tools).
 
@@ -295,4 +300,5 @@ code 1_python_basics_and_pydantic/1_python-refresher
 code 1_python_basics_and_pydantic/2_pydantic
 code "4_langchain_models_messages/Reference Materials"
 code 4_langchain_models_messages/langchain-course
+code "5_langchain_structured_output_tools/reference materials"
 ```
