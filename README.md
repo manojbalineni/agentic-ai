@@ -84,8 +84,13 @@ agentic-ai/
 │   │   └── 1_Langchain_structured_output_tools_agents.ipynb
 │   └── langchain_structured_output_tools/
 │       ├── src/langchain_structured_output_tools/
-│       │   └── __init__.py
+│       │   └── jupyter notebooks/
+│       │       ├── 1_langchain_structured_output.ipynb
+│       │       ├── 1_cinebot_structured_output.ipynb
+│       │       ├── 2_langchain_tools.ipynb
+│       │       └── 2_langchain_cinebot_tools_example.ipynb
 │       ├── pyproject.toml
+│       ├── uv.lock
 │       └── README.md
 └── README.md
 ```
@@ -203,7 +208,16 @@ The project is in [`4_langchain_models_messages/langchain-course`](./4_langchain
 
 #### 🧰 LangChain Structured Output & Tools
 
-A new project for the next part of the course: structured output, tools, and agents in LangChain. It has been created with `uv` and currently contains only the starter package in [`5_langchain_structured_output_tools/langchain_structured_output_tools/src/langchain_structured_output_tools`](./5_langchain_structured_output_tools/langchain_structured_output_tools/src/langchain_structured_output_tools). Lessons will be added as the module progresses.
+The next part of the course: getting structured output from agents, then giving them tools. The project uses `langchain`, `langchain-openai`, `langchain-community`, and `langgraph`, and also installs `langchain-mcp-adapters`, `langchain-chroma`, `chromadb`, and `pypdf` for later lessons.
+
+Lesson notebooks are in [`5_langchain_structured_output_tools/langchain_structured_output_tools/src/langchain_structured_output_tools/jupyter notebooks`](./5_langchain_structured_output_tools/langchain_structured_output_tools/src/langchain_structured_output_tools/jupyter%20notebooks):
+
+| Notebook | Purpose |
+| --- | --- |
+| `1_langchain_structured_output.ipynb` | Uses `create_agent` with a `response_format` to return validated Pydantic objects in `result["structured_response"]`. Starts with a plain schema (`ContactInfo`, which auto-selects `ProviderStrategy`), then uses `ToolStrategy` for a product review with `Literal` fields and value constraints, a custom `tool_message_content`, and a `Union` of schemas. Ends with error handling: the default `handle_errors=True`, a custom retry message, and a custom handler for `StructuredOutputValidationError` and `MultipleStructuredOutputsError` |
+| `1_cinebot_structured_output.ipynb` | 🚧 Not started yet: structured output applied to the CineBot example |
+| `2_langchain_tools.ipynb` | 🚧 Not started yet: tools in LangChain |
+| `2_langchain_cinebot_tools_example.ipynb` | 🚧 Not started yet: tools applied to the CineBot example |
 
 Reference notes are in [`5_langchain_structured_output_tools/reference materials`](./5_langchain_structured_output_tools/reference%20materials):
 
@@ -247,6 +261,8 @@ For the Agent Project, create a `.env` file inside `2_agents_with_python_and_pro
 For LangChain Basics, create a `.env` file inside `3_langchain_introduction/lang-chain-basics` with `OPENAI_API_KEY` set (add `ANTHROPIC_API_KEY` to try Anthropic models).
 
 For the LangChain Course, create a `.env` file inside `4_langchain_models_messages/langchain-course` with `OPENAI_API_KEY` and `OPENROUTER_API_KEY` set.
+
+For LangChain Structured Output & Tools, create a `.env` file inside `5_langchain_structured_output_tools/langchain_structured_output_tools` with `OPENAI_API_KEY` set.
 
 The provider demos select an available key at runtime. Groq and OpenRouter provide OpenAI-compatible integrations, while Anthropic uses the Anthropic SDK.
 
@@ -301,4 +317,5 @@ code 1_python_basics_and_pydantic/2_pydantic
 code "4_langchain_models_messages/Reference Materials"
 code 4_langchain_models_messages/langchain-course
 code "5_langchain_structured_output_tools/reference materials"
+code 5_langchain_structured_output_tools/langchain_structured_output_tools
 ```
